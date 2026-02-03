@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Baka Sigma Valentine</title>
+  <style>
+    body {
+      background: radial-gradient(circle, #000000, #1a1a1a);
+      font-family: Arial, sans-serif;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    .card {
+      background: #111;
+      padding: 35px;
+      border-radius: 20px;
+      max-width: 650px;
+      text-align: center;
+      box-shadow: 0 0 30px rgba(255,255,255,0.2);
+    }
+
+    h1 {
+      font-size: 2.5em;
+      text-transform: uppercase;
+    }
+
+    .emoji {
+      font-size: 2em;
+    }
+
+    p {
+      font-size: 1.2em;
+      line-height: 1.7;
+    }
+
+    button {
+      font-size: 1.1em;
+      padding: 12px 28px;
+      margin: 12px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      background: white;
+      color: black;
+      font-weight: bold;
+      transition: transform 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+    }
+
+    .response {
+      margin-top: 25px;
+      font-size: 1.3em;
+      font-weight: bold;
+    }
+
+    .signature {
+      margin-top: 30px;
+      font-size: 1.2em;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <div class="emoji">😈🖤🔥</div>
+
+    <h1>Baka Question.</h1>
+
+    <p>
+      Listen.<br>
+      I don’t usually do this…<br>
+      Because I’m literally a <strong>sigma</strong>. 🗿
+    </p>
+
+    <p>
+      But somehow you hacked my NPC brain.<br>
+      Now I’m smiling at my phone like a <strong>BAKA</strong>. 🤦‍♂️💀
+    </p>
+
+    <p>
+      So answer carefully.<br>
+      <strong>Will you be my Valentine?</strong> 💘
+    </p>
+
+    <button onclick="yesClicked()">Yes (W Sigma Move)</button>
+    <button onclick="noClicked()">No (L NPC Choice)</button>
+
+    <div id="response" class="response"></div>
+
+    <div class="signature">
+      — Noah 🗿💔💘
+    </div>
+  </div>
+
+  <script>
+    function yesClicked() {
+      document.getElementById("response").innerHTML =
+        "CORRECT ANSWER. 😈🔥💘<br>You just upgraded to SIGMA STATUS.<br>Happy Valentine’s Day, baka smirk";
+    }
+
+    function noClicked() {
+      document.getElementById("response").innerHTML =
+        "WRONG. ❌💀<br>The sigma never takes Ls.<br>Try again, baka 😤";
+    }
+  </script>
+</body>
+</html>
